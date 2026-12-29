@@ -1,0 +1,1 @@
+Control when the Trackers Alliance mission starts. By default, the Tracker will not bother you. One gameplay setting brings her back.

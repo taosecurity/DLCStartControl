@@ -1,0 +1,77 @@
+[size=4][b][color=#6fa8dc]Introduction[/color][/b][/size]
+Finish One Small Step, fly off in your ship, and Shattered Space comes calling, whether or not your character is ready for it. DLC Start Control Shattered Space lets you choose when that happens. While its setting is Disable, Shattered Space is held back. When you want to play it, set it to Enable, and it starts the normal way.
+
+This mod is intended for new characters, and for players who want to control when they start this content.
+
+I'm aware there are other mods which control when Shattered Space starts. I wanted a simple mod to keep in my load order with one toggle: enable or disable. If you want more granular control or conditions which prompt the quest to start, please consider the existing alternatives.
+
+[size=4][b][color=#6fa8dc]Features[/color][/b][/size]
+The mod gives Shattered Space one switch and changes nothing else about it.
+[list]
+[*][b][color=#d98f40]Begin in Gameplay Options.[/color][/b] Open Settings > Gameplay Options > DLC Start Control - Shattered Space. The Start Shattered Space setting is Disable by default.
+[*][b][color=#d98f40]Disable holds Shattered Space back.[/color][/b] Its first quest, "What Remains", can't begin.
+[*][b][color=#d98f40]Enable lets it start the normal way.[/color][/b] Shattered Space's own start conditions still apply. You must have finished One Small Step, or be on a New Game Plus start, and arrive in space at a new location aboard your home ship. Landing or walking around a city won't start it.
+[*][b][color=#d98f40]Once Shattered Space has begun, the switch no longer matters.[/color][/b] Setting Disable again doesn't stop or undo it.
+[*][b][color=#d98f40]It works with Fresh Start.[/color][/b] The two mods share no records, and their load order doesn't matter. Fresh Start's choices that skip the main quest finish One Small Step for you. With its first choice, you finish that quest at the Lodge.
+[*][b][color=#d98f40]It warns you after an update.[/color][/b] At every load it checks that Shattered Space still matches the version the mod was built for, and it tells you on screen if it looks updated. The check can't see every kind of update.
+[/list]
+
+[size=4][b][color=#6fa8dc]Settings[/color][/b][/size]
+Both options are in Settings > Gameplay Options > DLC Start Control - Shattered Space. The menu shows each one as Disable or Enable.
+[list]
+[*][b][color=#d98f40]Start Shattered Space is Disable by default.[/color][/b] Disable holds Shattered Space back until you are ready. Enable lets it begin the normal way.
+[*][b][color=#d98f40]Show Debug Messages (PC only) is Disable by default.[/color][/b] Enable shows the mod's log lines on screen.
+[/list]
+
+[size=4][b][color=#6fa8dc]Fixes[/color][/b][/size]
+None.
+
+[size=4][b][color=#6fa8dc]Tested game version, potential issues, and help needed[/color][/b][/size]
+DLC Start Control Shattered Space was tested on Starfield 1.16.244 (Steam). It replaces no vanilla script.
+[list]
+[*][b][color=#d98f40]Another mod that changes the same record will conflict.[/color][/b] The mod changes one record of the add-on, the Story Manager quest node [b]SFBGS001_MQ01_QuestNode[/b]. It adds one condition in front of the record's own conditions and keeps those as they are. Don't use it with Paul Brock's Not Yet Shattered Space, which changes the same record.
+[/list]
+
+[size=4][b][color=#6fa8dc]Adding to or removing from a save[/color][/b][/size]
+You can add or remove the mod at any time.
+[list]
+[*][b][color=#d98f40]You can add it to a game in progress.[/color][/b] The switch only holds back a start that hasn't happened yet. If Shattered Space has already begun, the mod changes nothing.
+[*][b][color=#d98f40]You can remove it at any time.[/color][/b] If the mod was holding Shattered Space back, Shattered Space then starts the normal way.
+[/list]
+
+[size=4][b][color=#6fa8dc]License and permissions[/color][/b][/size]
+The mod uses the MIT License ([b]LICENSE-DLCStartControl.txt[/b] in the zip). You may use, change, and share it, including in your own mods, as long as you keep the copyright notice.
+
+[size=4][b][color=#6fa8dc]Credits and thank yous[/color][/b][/size]
+These people and tools helped make this mod possible.
+[list]
+[*][b][color=#d98f40]Paul Brock's Not Yet mods inspired this one.[/color][/b] His mods, such as [url=https://www.nexusmods.com/starfield/mods/14112]Not Yet Shattered Space[/url], inspired DLC Start Control Shattered Space. This mod is a separate build with its own records and scripts, and none of his files are used.
+[*][b][color=#d98f40]Mutagen built the plugin.[/color][/b] The Mutagen team's [url=https://github.com/Mutagen-Modding/Mutagen]Mutagen[/url] was used to build the plugin.
+[*][b][color=#d98f40]Bethesda Game Studios made the game.[/color][/b] Bethesda made [url=https://bethesda.net/en/game/starfield]Starfield[/url] and the [url=https://store.steampowered.com/app/2722710/Starfield_Creation_Kit/]Creation Kit[/url], whose Papyrus compiler built the scripts.
+[*][b][url=https://www.anthropic.com/claude]Claude[/url][/b] (Anthropic's AI model, Claude Opus 5.6, in [url=https://claude.com/claude-code]Claude Code[/url]) helped program and test the mod.
+[/list]
+
+[size=4][b][color=#6fa8dc]Requirements and installation[/color][/b][/size]
+The mod needs the Shattered Space add-on ([b]ShatteredSpace.esm[/b]). It doesn't need SFSE.
+
+Install DLC Start Control Shattered Space with Vortex or another mod manager, then enable [b]DLCStartControl-ShatteredSpaceAddon.esm[/b]. To install by hand, copy the contents of the download into [b]Starfield\Data[/b] and enable the plugin. Load it after [b]ShatteredSpace.esm[/b]. It is a light plugin, so it doesn't use a full load-order slot.
+
+[size=4][b][color=#6fa8dc]Logging[/color][/b][/size]
+Set [b]Show Debug Messages (PC only)[/b] to Enable to see the mod's log lines on screen. For a full log, add these lines to [b]Documents\My Games\Starfield\StarfieldCustom.ini[/b] and restart the game:
+[code]
+[Papyrus]
+bEnableLogging=1
+bEnableTrace=1
+bLoadDebugInformation=1
+[/code]
+The log is [b]Documents\My Games\Starfield\Logs\Script\Papyrus.0.log[/b]. This mod's lines start with DLCSC in square brackets, followed by Shattered Space. A line is written when the mod first starts, at every load, and whenever you change the switch. It gives the switch state and whether "What Remains" has started. A "form not found" style line next to the version check is expected.
+
+The console can't find light-plugin quests or globals by name, so [b]cqf[/b] and [b]set[/b] commands won't work on this mod. Use the Gameplay Options switch.
+
+For additional assistance on PC see [url=https://taosecurity.github.io/starfield-help-richard-help-you/]Help Richard Help You[/url].
+
+[size=4][b][color=#6fa8dc]Building from source[/color][/b][/size]
+The source isn't published yet.
+
+[size=4][b][color=#6fa8dc]Built with Richard's Public Modding Tools[/color][/b][/size]
+Richard built this mod using his Public Modding Tools. Learn more about them at [url=https://taosecurity.github.io/starfield-pmt-guide/]taosecurity.github.io/starfield-pmt-guide[/url], and see his other Starfield modding resources at [url=https://taosecurity.github.io/]taosecurity.github.io[/url].

@@ -1,0 +1,79 @@
+[size=4][b][color=#6fa8dc]Introduction[/color][/b][/size]
+From the first hour of every new game, the tracker Inevitable waits for you. DLC Start Control Trackers Alliance lets you choose when that happens. While its setting is Disable, she stays out of sight and the quest stays out of your mission log. When you want to start the Trackers Alliance quest, set it to Enable. She will appear at a spaceport.
+
+I know Trackers Alliance isn't strictly a DLC, but when combined with the Trackers Alliance Complete Bounty Series Creation, it acts and feels like a DLC.
+
+[size=4][b][color=#6fa8dc]Features[/color][/b][/size]
+The mod gives the Trackers Alliance one switch and changes nothing else.
+
+[list]
+[*][b][color=#d98f40]Begin in Gameplay Options.[/color][/b] Open Settings > Gameplay Options > DLC Start Control - Trackers Alliance. The Start Trackers Alliance setting is Disable by default.
+[*][b][color=#d98f40]Disable hides Inevitable.[/color][/b] She doesn't wait for you at any spaceport, nobody calls out to you, and "The Trackers Alliance" stays out of your mission log.
+[*][b][color=#d98f40]Enable brings her back.[/color][/b] If you are standing in one of her cities, she appears at its spaceport right away. Otherwise she waits at the next city spaceport at which you land. From there the Trackers Alliance runs exactly as in the base game.
+[*][b][color=#d98f40]Once the Alliance has begun, the switch no longer matters.[/color][/b] Setting Disable again doesn't hide her or stop the quest.
+[*][b][color=#d98f40]You can still find the Alliance on your own.[/color][/b] If you walk into the Trackers Alliance HQ in Akila City and talk to Agent No. 1, the quest starts, even if the switch is set to Disable.
+[*][b][color=#d98f40]It changes no game records.[/color][/b] The mod is one light plugin with its own quest and script, so it doesn't conflict with mods that edit the Trackers Alliance's records.
+[*][b][color=#d98f40]It warns you after a game update.[/color][/b] At every load it checks that the Trackers Alliance still matches the version the mod was built for, and it tells you on screen if it looks updated.
+[/list]
+
+[size=4][b][color=#6fa8dc]Settings[/color][/b][/size]
+Both options are in Settings > Gameplay Options > DLC Start Control - Trackers Alliance. The menu shows each one as Disable or Enable.
+
+[list]
+[*][b][color=#d98f40]Start Trackers Alliance is Disable by default.[/color][/b] Disable hides Inevitable until you are ready. Enable shows her and lets the Trackers Alliance begin the normal way.
+[*][b][color=#d98f40]Show Debug Messages (PC only) is Disable by default.[/color][/b] Enable shows the mod's log lines on screen.
+[/list]
+
+[size=4][b][color=#6fa8dc]Fixes[/color][/b][/size]
+None.
+
+[size=4][b][color=#6fa8dc]Tested game version, potential issues, and help needed[/color][/b][/size]
+DLC Start Control Trackers Alliance was tested on Starfield 1.16.244 (Steam). It replaces no vanilla script.
+
+[size=4][b][color=#6fa8dc]Adding to or removing from a save[/color][/b][/size]
+You can add the mod at any time. Turn its switch to Enable before you remove it.
+
+[list]
+[*][b][color=#d98f40]You can add it to a game in progress.[/color][/b] If you haven't met Inevitable yet, she is hidden from your next load until you Enable the setting. If the Trackers Alliance has already begun, the mod changes nothing.
+[*][b][color=#d98f40]Set it to Enable before you remove it.[/color][/b] Set Start Trackers Alliance to Enable so that Inevitable is shown again. Then save and remove the mod.
+[/list]
+
+[size=4][b][color=#6fa8dc]License and permissions[/color][/b][/size]
+The mod uses the MIT License ([b]LICENSE-DLCStartControl-TrackersAlliance.txt[/b] in the zip). You may use, change, and share it, including in your own mods, as long as you keep the copyright notice.
+
+[size=4][b][color=#6fa8dc]Credits and thank yous[/color][/b][/size]
+These people and tools helped make this mod possible.
+
+[list]
+[*][b][color=#d98f40]Paul Brock's Not Yet mods inspired this one.[/color][/b] His mods, such as [url=https://www.nexusmods.com/starfield/mods/14112]Not Yet Shattered Space[/url], inspired DLC Start Control Trackers Alliance. This mod is a separate build with its own records and scripts, and none of his files are used.
+[*][b][color=#d98f40]Mutagen built the plugin.[/color][/b] The Mutagen team's [url=https://github.com/Mutagen-Modding/Mutagen]Mutagen[/url] was used to build the plugin.
+[*][b][color=#d98f40]Bethesda Game Studios made the game.[/color][/b] Bethesda made [url=https://bethesda.net/en/game/starfield]Starfield[/url] and the [url=https://store.steampowered.com/app/2722710/Starfield_Creation_Kit/]Creation Kit[/url], whose Papyrus compiler built the scripts.
+[*][b][url=https://www.anthropic.com/claude]Claude[/url][/b] (Anthropic's AI model, Claude Opus 5.5, in [url=https://claude.com/claude-code]Claude Code[/url]) helped program and test the mod.
+[/list]
+
+[size=4][b][color=#6fa8dc]Requirements and installation[/color][/b][/size]
+The mod needs only the base game ([b]Starfield.esm[/b] and [b]SFBGS003.esm[/b], which every copy of Starfield has had since 2024). It doesn't need SFSE.
+
+Install DLC Start Control Trackers Alliance with Vortex or another mod manager, then enable [b]DLCStartControl-TrackersAlliance.esm[/b]. To install by hand, copy the contents of the download into [b]Starfield\Data[/b] and enable the plugin. It is a light plugin, so it doesn't use a full load-order slot.
+
+[size=4][b][color=#6fa8dc]Logging[/color][/b][/size]
+Turn on [b]Show Debug Messages (PC only)[/b] to see the mod's log lines on screen. For a full log, add these lines to [b]Documents\My Games\Starfield\StarfieldCustom.ini[/b] and restart the game:
+
+[code]
+[Papyrus]
+bEnableLogging=1
+bEnableTrace=1
+bLoadDebugInformation=1
+[/code]
+
+The log is [b]Documents\My Games\Starfield\Logs\Script\Papyrus.0.log[/b]. This mod's lines start with DLCSC in square brackets, followed by Trackers Alliance. A line is written at a new game, at every load, and whenever you change the switch. It gives the switch state, the Trackers Alliance quest's stage, and when the mod hides, shows, or moves Inevitable. A "form not found" style line next to the update check is expected. A "Cannot call SnapIntoInteraction on actors without 3D" error from [b]SFBGS003MiscPointerQuestScript[/b] comes from the game's own script and also happens without this mod.
+
+The console can't find light-plugin quests or globals by name, so [b]cqf[/b] and [b]set[/b] commands won't work on this mod. Use the Gameplay Options switch.
+
+For additional assistance on PC see [url=https://taosecurity.github.io/starfield-help-richard-help-you/]Help Richard Help You[/url].
+
+[size=4][b][color=#6fa8dc]Building from source[/color][/b][/size]
+The source isn't published yet.
+
+[size=4][b][color=#6fa8dc]Built with Richard's Public Modding Tools[/color][/b][/size]
+Richard built this mod using his Public Modding Tools. Learn more about them at [url=https://taosecurity.github.io/starfield-pmt-guide/]taosecurity.github.io/starfield-pmt-guide[/url], and see his other Starfield modding resources at [url=https://taosecurity.github.io/]taosecurity.github.io[/url].

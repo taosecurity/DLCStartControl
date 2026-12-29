@@ -1,0 +1,35 @@
+{
+  "plugin": "DLCStartControl-ShatteredSpaceAddon.esm",
+  "name": "DLCStartControl",
+  "version": "1.0.2",
+  "scripts": { "source": ".build/gen", "files": ["DLCSC/StartControlScript_SS"] },
+  "builder": { "project": "Builder", "args": ["{data}", "{dist}", "{version}", ""] },
+  "parts": [
+    { "plugin": "DLCStartControl-TerranArmada.esm", "scripts": { "files": ["DLCSC/StartControlScript_TA"] },
+      "files": { "TerranArmada/README.md": "README-{plugin}.md" } },
+    { "plugin": "DLCStartControl-Watchtower.esm", "scripts": { "files": ["DLCSC/StartControlScript_WT"] },
+      "files": { "Watchtower/README.md": "README-{plugin}.md" } },
+    { "plugin": "DLCStartControl-TrackersAlliance.esm", "scripts": { "files": ["DLCSC/StartControlScript_TRK", "DLCSC/TrackersAllianceControlScript"] },
+      "files": { "TrackersAlliance/README.md": "README-{plugin}.md" } }
+  ],
+  "zip": {
+    "name": "{plugin}-{version}.zip",
+    "folder": "dist",
+    "files": {
+      "ShatteredSpace/README.md": "README-DLCStartControl-ShatteredSpaceAddon.md",
+      "LICENSE": "LICENSE-{name}.txt"
+    }
+  },
+  // Sections of each mod's document that its Creations description leaves out.
+  "creations": {
+    "drop": ["Installation", "Logging", "Building from source", "Built with Richard's Public Modding Tools"]
+  },
+  // The files the author's own project shares with the GitHub repo (sf-mod-build public-copy).
+  "publicCopy": {
+    "files": ["README.md", "LICENSE", "sfmod.json", "Builder", "Scripts/Source",
+      "ShatteredSpace/README.md", "TerranArmada/README.md", "Watchtower/README.md", "TrackersAlliance/README.md"],
+    "own": [".gitattributes", ".gitignore", "AGENTS.md", "CHANGELOG.md", "build.sh", "store-pages"],
+    "ignored": [".build", "dist", "Builder/bin", "Builder/obj"],
+    "words": "private-words.txt"
+  }
+}

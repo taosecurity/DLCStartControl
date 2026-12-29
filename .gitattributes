@@ -1,0 +1,4 @@
+# build.sh must keep LF line endings, or Git Bash fails on a Windows checkout.
+*.sh text eol=lf
+# The posted store texts stay as they were posted, line endings included.
+store-pages/** -text

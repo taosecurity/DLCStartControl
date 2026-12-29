@@ -1,0 +1,26 @@
+# Build output
+bin/
+obj/
+.build/
+dist/
+release/
+creations-out/
+.vs/
+*.log
+# the note sf-mod-build leaves when a build stopped
+dist-unfinished.txt
+
+# Game files and built plugins, archives and binaries
+*.esm
+*.esp
+*.esl
+*.ba2
+*.pex
+*.dll
+*.pdb
+*.exe
+
+# Downloads and release packages
+*.zip
+*.7z
+*.rar

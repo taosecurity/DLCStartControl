@@ -1,0 +1,1 @@
+Decide when Terran Armada begins. By default, the invasion waits. One gameplay setting lets it start the normal way.
