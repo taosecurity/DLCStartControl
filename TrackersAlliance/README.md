@@ -72,7 +72,7 @@ Install DLC Start Control Trackers Alliance with Vortex or another mod manager, 
 
 ## Logging
 
-Turn on **Show Debug Messages (PC only)** to see the mod's log lines on screen. For a full log, add these lines to `Documents\My Games\Starfield\StarfieldCustom.ini` and restart the game:
+Set **Show Debug Messages (PC only)** to Enable to see the mod's log lines on screen. For a full log, add these lines to `Documents\My Games\Starfield\StarfieldCustom.ini` and restart the game:
 
 ```ini
 [Papyrus]

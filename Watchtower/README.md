@@ -45,6 +45,7 @@ None.
 
 DLC Start Control Watchtower was tested on Starfield 1.16.244 (Steam). It hasn't been tested on Xbox or PlayStation yet. Setting Disable after "Reunited" has begun hasn't been tested in the game either. It replaces no vanilla script.
 
+- **The log is wrong after "Reunited" ends.** Watchtower's second quest stops "Reunited" without completing it, and this mod doesn't recognize that yet. From then on its log lines, and the messages on screen when Show Debug Messages is set to Enable, say that the first quest hasn't started. At Disable they also say that Watchtower is held back. The story isn't affected.
 - **Another mod that changes the same record will conflict.** The mod changes one record of the Creation, the condition form `kgcShip_CNDF_MQ01_Startup`. It adds one condition in front of the record's own conditions and keeps those as they are. Don't use it with Paul Brock's Not Yet Watchtower, which changes the same record.
 
 ## Adding to or removing from a save

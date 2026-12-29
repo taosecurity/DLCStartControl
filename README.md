@@ -61,13 +61,13 @@ Each mod needs only its own add-on, as the table shows. None of them needs SFSE.
 
 ## Tested game version
 
-All four were tested on Starfield 1.16.244 (Steam). They haven't been tested on Xbox or PlayStation yet. Each mod's README says what else wasn't tested.
+All four were tested on Starfield 1.16.244 (Steam). They haven't been tested on Xbox or PlayStation yet. Each mod's README lists its known issues and what else wasn't tested.
 
 ## Building from source
 
 In Git Bash, `./build.sh` compiles the scripts, makes the four plugins and writes the four zips in `dist`. You need Windows, Starfield on Steam with all four add-ons, the Creation Kit, the .NET 10 SDK and [sf-mod-build](https://github.com/taosecurity/sf-mod-build). [AGENTS.md](AGENTS.md) lists the versions and steps.
 
-The source is at 1.0.2 for all four mods. The released Trackers Alliance mod is 1.0.1, because the 1.0.2 changes were for the other three. A Trackers Alliance zip that you build here says 1.0.2, and its log lines say Enable and Disable where 1.0.1's say On and Off.
+The source is at 1.0.2 for all four mods. The released Trackers Alliance mod is 1.0.1, because the 1.0.2 changes were for the other three. A Trackers Alliance zip that you build here is named 1.0.2 but still holds the README of 1.0.1, and some of its log lines are worded differently.
 
 ## Found a mistake?
 
