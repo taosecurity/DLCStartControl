@@ -57,3 +57,5 @@ These people and tools helped make this mod possible.
 REQUIREMENTS
 
 The mod needs the Shattered Space add-on (ShatteredSpace.esm). It doesn't need SFSE.
+
+The source is on GitHub: https://github.com/taosecurity/DLCStartControl

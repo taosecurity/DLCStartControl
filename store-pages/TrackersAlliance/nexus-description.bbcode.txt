@@ -73,7 +73,7 @@ The console can't find light-plugin quests or globals by name, so [b]cqf[/b] and
 For additional assistance on PC see [url=https://taosecurity.github.io/starfield-help-richard-help-you/]Help Richard Help You[/url].
 
 [size=4][b][color=#6fa8dc]Building from source[/color][/b][/size]
-The source isn't published yet.
+The source is on GitHub: [url=https://github.com/taosecurity/DLCStartControl]github.com/taosecurity/DLCStartControl[/url]
 
 [size=4][b][color=#6fa8dc]Built with Richard's Public Modding Tools[/color][/b][/size]
 Richard built this mod using his Public Modding Tools. Learn more about them at [url=https://taosecurity.github.io/starfield-pmt-guide/]taosecurity.github.io/starfield-pmt-guide[/url], and see his other Starfield modding resources at [url=https://taosecurity.github.io/]taosecurity.github.io[/url].

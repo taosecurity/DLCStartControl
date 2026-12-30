@@ -60,3 +60,5 @@ These people and tools helped make this mod possible.
 REQUIREMENTS
 
 The mod needs Kinggath Creations' Watchtower Creation (kinggathcreations_spaceship.esm). It doesn't need SFSE.
+
+The source is on GitHub: https://github.com/taosecurity/DLCStartControl

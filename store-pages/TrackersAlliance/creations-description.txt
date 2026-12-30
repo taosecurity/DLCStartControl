@@ -54,3 +54,5 @@ These people and tools helped make this mod possible.
 REQUIREMENTS
 
 The mod needs only the base game (Starfield.esm and SFBGS003.esm, which every copy of Starfield has had since 2024). It doesn't need SFSE.
+
+The source is on GitHub: https://github.com/taosecurity/DLCStartControl

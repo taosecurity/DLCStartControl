@@ -13,4 +13,4 @@ This folder keeps a copy of the text posted on each mod's store pages, so it sta
 - `creations-description.txt` is the Creations text. It keeps Windows line endings, because the Creation Kit's Description box drops line breaks from text without them.
 - Watchtower is on Creations only. Nexus Mods doesn't allow mods for paid Creations other than the official DLCs.
 
-The Nexus texts were posted before this repository was public, so they say that the source isn't published yet. The READMEs inside the released zips say the same.
+The line that links to this repository was added to the pages on 2026-12-29. The READMEs inside the released zips are older, so they still say that the source isn't published yet.
