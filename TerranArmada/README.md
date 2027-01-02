@@ -44,6 +44,7 @@ None.
 DLC Start Control Terran Armada was tested on Starfield 1.16.244 (Steam). It hasn't been tested on Xbox or PlayStation yet. Setting Disable after "Attack of the Terran Armada" has begun hasn't been tested in the game either. It replaces no vanilla script.
 
 - **Another mod that changes the same record will conflict.** The mod changes one record of the add-on, the Story Manager quest node `SFTER_MQIntro_Start`. It adds one condition in front of the record's own conditions and keeps those as they are. Don't use it with Paul Brock's Not Yet Terran Armada, which changes the same record.
+- **Roleplayers' Alternate Start starts Terran Armada anyway.** [That mod](https://www.nexusmods.com/starfield/mods/15094) starts the first Terran Armada quest itself, so Disable can't hold it back. I have asked its author to add support for this mod. Until then, use one of the Terran Armada delay mods that its page lists as compatible in place of this one.
 
 ## Adding to or removing from a save
 
